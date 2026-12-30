@@ -1,5 +1,6 @@
 # 💫 About Me:
-👨‍🎓 I’m currently a Software Engineering student at Tôn Đức Thắng University.<br>
+🎓 I’m a Software Engineering graduate from Tôn Đức Thắng University.<br>
+💼 I’m currently working as a Web Administrator and IT Helpdesk at Chien Thang N.G.<br>
 📊 I aspire to become a Business Analyst with a strong interest in data and business processes.<br>
 💡 I enjoy programming and building IoT projects with embedded systems.<br>
 🎮 In my free time, I enjoy playing games, chatting, and hanging out with friends.<br>
